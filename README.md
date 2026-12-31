@@ -73,7 +73,7 @@ Sample `POST /api/estimate` request body:
 ## 7. Important links
 - **Live demo:** https://cloud-wise-2500320100808.vercel.app/
 - **Health endpoint:** https://cloud-wise-2500320100808.vercel.app/health
-- **GitHub repository:** https://github.com/Pawani-0997 (`Pawani-0997`)
+- **GitHub repository:** https://github.com/Pawani-0997/CloudWise---2500320100808 (`Pawani-0997`)
 
 ## 8. Declaration
 This is the individual work of Pawani Dubey (Roll No. 2500320100808), completed for Cloud Hackathon 2026. I can explain every part of the codebase.
